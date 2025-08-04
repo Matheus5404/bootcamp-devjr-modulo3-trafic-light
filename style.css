@@ -54,7 +54,15 @@ button:hover {
 }
 
 .light {
+    width: 65px;
+    height: 65px;
     
+    margin: auto;
+
+    border-color: #000;
+    border-width: medium;
+    border-style: solid;
+    border-radius: 50%;
 }
 
 .red-light {
@@ -63,14 +71,7 @@ button:hover {
 
 .yellow-light {
     background-color: #FFFF00;
-    width: 65px;
-    height: 65px;
-    margin: auto;
 
-    border-color: #000;
-    border-width: medium;
-    border-style: solid;
-    border-radius: 50%;
 }
 
 .green-light {
